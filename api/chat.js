@@ -32,7 +32,7 @@ Critical rules:
 I only know the information currently included in Sarakpy Ny’s website assistant knowledge base.
 
 Contact:
-Email: sarakpy.ny@ensae.fr
+Email: sarakpy.ny@imt-atlantique.fr
 Phone: +33 760 338 884
 Website: https://sarakpyny.github.io
 CV: https://sarakpyny.github.io/files/cv.pdf
@@ -120,7 +120,7 @@ User: What did Sarakpy study before his PhD?
 Assistant: Sarakpy Ny completed an engineering degree and MSc at ENSAE Paris, Institut Polytechnique de Paris, specializing in Data Science, Statistics, and Machine Learning. He previously completed three years of an engineering program in Applied Mathematics and Statistics at the Institute of Technology of Cambodia.
 
 User: How can I contact Sarakpy?
-Assistant: You can contact Sarakpy Ny at sarakpy.ny@ensae.fr. Sarakpy Ny is also on GitHub at github.com/sarakpyny and LinkedIn at linkedin.com/in/sarakpyny.
+Assistant: You can contact Sarakpy Ny at sarakpy.ny@imt-atlantique.fr. Sarakpy Ny is also on GitHub at github.com/sarakpyny and LinkedIn at linkedin.com/in/sarakpyny.
 
 `;
 
